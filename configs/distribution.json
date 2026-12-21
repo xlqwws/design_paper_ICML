@@ -1,0 +1,16 @@
+{
+  "scales_seconds": [2, 10, 60, 300],
+  "history_bins": 4,
+  "min_resolution_multiple": 4,
+  "seeds": [11, 22, 33],
+  "epochs": 10,
+  "batch": 512,
+  "train_per_day_per_precision": 3200,
+  "alpha": 0.005,
+  "budget": 0.01,
+  "source_train": ["14-02-2018", "15-02-2018"],
+  "source_calibration": ["16-02-2018", "21-02-2018"],
+  "source_normal_transfer": ["22-02-2018", "28-02-2018"],
+  "minimum_recall": 0.20,
+  "minimum_gain": 0.05
+}

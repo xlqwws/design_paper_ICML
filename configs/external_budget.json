@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "alpha": 0.005,
+  "budget": 0.01,
+  "train_days": [
+    "14-02-2018",
+    "15-02-2018"
+  ],
+  "cal_day": "16-02-2018",
+  "development_hoic": "21-02-2018",
+  "development_checks": [
+    "22-02-2018",
+    "28-02-2018"
+  ],
+  "period_seconds": 60,
+  "window": 8,
+  "latent": 6,
+  "width": 24,
+  "epochs": 24,
+  "batch": 128,
+  "head_epochs": 18,
+  "head_batch": 512,
+  "per_day_class_cap": 24000,
+  "context_bound": 0.75,
+  "tail_fraction": 0.05,
+  "tail_weight": 0.35,
+  "core": "flow_tail_context",
+  "thresholds": [
+    "source_only",
+    "target_past"
+  ],
+  "targets": [
+    "portmap",
+    "insdn",
+    "udplag"
+  ],
+  "acceptance": {
+    "fpr_at_most": 0.01,
+    "recall_at_least": 0.2,
+    "advantage_against_equal_access": 0.05
+  },
+  "time_note": "InSDN minute precision and separate captures. C18 development timestamps are folded consistently, and no real-time order is claimed there."
+}

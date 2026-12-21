@@ -1,0 +1,22 @@
+{
+  "portmap": {
+    "origin": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+    "download": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677e/03-11/Portmap.csv",
+    "scope": "same research program, unseen capture and DDoS family; flow-level labels"
+  },
+  "udplag": {
+    "origin": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+    "download": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677e/03-11/UDPLag.csv",
+    "scope": "unseen capture; UDP and Syn reported as ancillary diagnostic families"
+  },
+  "insdn": {
+    "origin": "https://doi.org/10.1109/ACCESS.2020.3022633",
+    "download": "https://aseados.ucd.ie/datasets/SDN/InSDN_DatasetCSV.zip",
+    "scope": "UCD external laboratory, label-separated files and mixed timestamp precision"
+  },
+  "oran": {
+    "origin": "https://zenodo.org/records/18923275",
+    "download": "https://zenodo.org/records/18923275/files/Network_Dataset.csv?download=1",
+    "scope": "excluded, aggregate export omits absolute timestamp and most required per-packet statistics"
+  }
+}

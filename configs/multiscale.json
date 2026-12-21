@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "scales_seconds": [
+    2,
+    10,
+    60,
+    300
+  ],
+  "history_bins": 4,
+  "min_resolution_multiple": 4,
+  "epochs": 14,
+  "batch": 512,
+  "alpha": 0.005,
+  "budget": 0.01,
+  "source_dates": [
+    "14-02-2018",
+    "15-02-2018"
+  ],
+  "source_cal_date": "16-02-2018",
+  "source_normal_cap_per_day": 14000,
+  "gicap_query_cap": 100000,
+  "udp_dev": "CIC-DDoS2019 UDPLag file, label UDPLag",
+  "external_site": "CyberFlowIoT-GICAP Universidad de Burgos university lab",
+  "external_calibration": "first three chronologically numbered benign-only captures, half reference, half threshold; no mixed-capture outcomes used for fitting",
+  "main_score": "liquid multiscale count-free predictive VAE, mean of five nonconformity scores before calibration",
+  "support_policy": "at least one history bin has an observation, scale >= four times timestamp resolution",
+  "stress_resolution_seconds": [
+    1,
+    10,
+    60
+  ],
+  "comparison": "same target flows and chronological threshold budget; 1% empirical ROC via test labels is diagnostic only",
+  "acceptance": {
+    "min_recall": 0.2,
+    "required_gain": 0.05,
+    "site_far_max": 0.01
+  },
+  "cic_precision_seconds": 1,
+  "gicap_precision_seconds": 0.001
+}

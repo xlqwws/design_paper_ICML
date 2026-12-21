@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "domains": [
+    "c17",
+    "c18",
+    "unsw",
+    "hikari"
+  ],
+  "models": [
+    "liquid",
+    "static",
+    "unit",
+    "gru",
+    "point"
+  ],
+  "epochs": 16,
+  "width": 40,
+  "latent": 10,
+  "batch": 1024,
+  "alpha": 0.01,
+  "target_support_fractions": [
+    0.34,
+    0.67
+  ],
+  "neighbors": 12,
+  "primary": "two-sided normal-reference evidence with four equally weighted evidence groups; grouped metrics and same capture HOIC diagnostics",
+  "external": "hikari is unseen in the prior study, provenance unverified beyond local file and manifest",
+  "timing": "c18 usable nondecreasing <=60s gaps; compare all and timed-mixed subset"
+}

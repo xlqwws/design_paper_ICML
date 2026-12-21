@@ -1,0 +1,77 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "sources": {
+    "c17": [
+      "c17",
+      "c18",
+      "unsw",
+      "improved"
+    ],
+    "c18": [
+      "c18",
+      "c17",
+      "unsw"
+    ],
+    "unsw": [
+      "unsw",
+      "c17",
+      "c18"
+    ],
+    "iot": [
+      "iot"
+    ],
+    "c17packet": [
+      "iot"
+    ]
+  },
+  "models": [
+    "liquid",
+    "gru",
+    "anchor_only",
+    "gaussian",
+    "deterministic",
+    "legacy",
+    "aced",
+    "transformer",
+    "lstm"
+  ],
+  "classical": [
+    "pca",
+    "iforest",
+    "ocsvm",
+    "lof",
+    "knn",
+    "ecdf"
+  ],
+  "epochs": 24,
+  "patience": 5,
+  "hidden": 48,
+  "z": 12,
+  "batch": 1024,
+  "lr": 0.003,
+  "budget": 0.25,
+  "alpha": 0.01,
+  "calibration_sizes": [
+    50,
+    100,
+    250,
+    1000
+  ],
+  "stress": [
+    "repeat",
+    "swap",
+    "reverse",
+    "missing10",
+    "missing30",
+    "missing50",
+    "missing70",
+    "noise"
+  ],
+  "primary": "paired absolute change of anomaly score after replacing history with repeated endpoint, liquid vs uncapped; clean AP and achieved FAR + recall are joint utility checks. All datasets reported."
+}

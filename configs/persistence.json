@@ -1,0 +1,15 @@
+{
+  "development": "c17 only. Introduced after inspecting c17. No new checkpoint training or test tuning.",
+  "primary": "persistent",
+  "comparison": "Matched clean AP vs legacy; retain endpoint evidence during sustained deviations. Check achieved 1% FAR, macro recall, conditional increment and kNN persistence control.",
+  "q": 0.75,
+  "cap": 0.75,
+  "increment": 0.25,
+  "models": [
+    "persistent",
+    "persistent_no_liquid",
+    "persistent_no_history_pool",
+    "persistent_knn",
+    "knn_pool_only"
+  ]
+}

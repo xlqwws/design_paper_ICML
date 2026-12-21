@@ -1,0 +1,17 @@
+{
+  "families": ["ntp", "ssdp", "ldap", "udp"],
+  "cal_families": ["netbios_cal", "mssql_cal"],
+  "source_train_days": ["14-02-2018", "15-02-2018"],
+  "source_cal_days": ["16-02-2018", "21-02-2018"],
+  "seeds": [11, 22, 33],
+  "scales_seconds": [2, 10, 60, 300],
+  "history_bins": 4,
+  "budget": 0.01,
+  "cal_alpha": 0.005,
+  "epochs": 8,
+  "steps": 32,
+  "negative_draw": 224,
+  "positive_draw": 64,
+  "minimum_recall": 0.20,
+  "minimum_gain": 0.05
+}

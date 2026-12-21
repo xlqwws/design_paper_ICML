@@ -1,0 +1,14 @@
+{
+  "scales_seconds": [2, 10, 60, 300],
+  "history_bins": 4,
+  "clock_seconds": 1,
+  "seeds": [11, 22, 33],
+  "epochs": 7,
+  "steps": 28,
+  "width": 0.6,
+  "cap": 0.15,
+  "alpha": 0.005,
+  "budget": 0.01,
+  "confidence_std_multiple": 2.0,
+  "validation_max_absolute_tail_shift": 0.02
+}

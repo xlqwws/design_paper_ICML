@@ -1,0 +1,49 @@
+{
+  "experiment_name": "smoke_synthetic",
+  "output_dir": "runs/smoke_synthetic",
+  "data": {
+    "datasets": [
+      {
+        "name": "synthetic",
+        "path": "synthetic",
+        "max_rows_per_family": 1200
+      }
+    ],
+    "protocol": "chronological",
+    "window_size": 6,
+    "window_stride": 6,
+    "train_fraction": 0.6,
+    "calibration_fraction": 0.2,
+    "seed": 11
+  },
+  "model": {
+    "hidden_dim": 24,
+    "latent_dim": 6,
+    "prior_components": 2,
+    "beta_kl": 0.01,
+    "consistency_weight": 0.05,
+    "domain_weight": 0.0,
+    "smoothness_weight": 0.01,
+    "ranking_weight": 0.1
+  },
+  "train": {
+    "epochs": 2,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 2,
+    "seed": 11,
+    "device": "cpu"
+  },
+  "evaluation": {
+    "alpha": 0.05,
+    "bootstrap_repeats": 20,
+    "explanation_examples": 2,
+    "counterfactual_steps": 5,
+    "counterfactual_learning_rate": 0.03,
+    "run_baselines": true,
+    "baseline_max_train": 500,
+    "legacy_epochs": 1,
+    "min_calibration_windows": 10,
+    "require_both_test_classes": true
+  }
+}

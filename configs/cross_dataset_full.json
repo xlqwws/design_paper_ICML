@@ -1,0 +1,68 @@
+{
+  "experiment_name": "cross_dataset_ciciot2023",
+  "output_dir": "runs/cross_dataset_ciciot2023",
+  "data": {
+    "datasets": [
+      {
+        "name": "CICIDS2017",
+        "path": "D:\\dataset\\CICIDS2017_improved",
+        "max_rows_per_family": 15000,
+        "include_files": [
+          "monday.csv",
+          "tuesday.csv",
+          "wednesday.csv",
+          "thursday.csv",
+          "friday.csv"
+        ]
+      },
+      {
+        "name": "CIC-UNSW-NB15",
+        "path": "D:\\dataset\\CIC-UNSW-NB15\\Data.csv",
+        "label_path": "D:\\dataset\\CIC-UNSW-NB15\\Label.csv",
+        "max_rows_per_family": 15000
+      },
+      {
+        "name": "CSECICIDS2018",
+        "path": "D:\\dataset\\CSECICIDS2018",
+        "max_rows_per_family": 12000
+      },
+      {
+        "name": "CIC-IoT-Dataset-2023",
+        "path": "D:\\dataset\\CIC-IoT-Dataset-2023",
+        "max_rows_per_family": 12000
+      }
+    ],
+    "protocol": "cross_dataset",
+    "test_dataset": "CIC-IoT-Dataset-2023",
+    "window_size": 8,
+    "window_stride": 4,
+    "train_fraction": 0.6,
+    "calibration_fraction": 0.2,
+    "seed": 11
+  },
+  "model": {
+    "hidden_dim": 128,
+    "latent_dim": 32,
+    "prior_components": 6,
+    "dropout": 0.15,
+    "beta_kl": 0.01,
+    "consistency_weight": 0.15,
+    "domain_weight": 0.1,
+    "smoothness_weight": 0.02,
+    "ranking_weight": 0.25
+  },
+  "train": {
+    "epochs": 75,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "patience": 10,
+    "seed": 11
+  },
+  "evaluation": {
+    "alpha": 0.01,
+    "bootstrap_repeats": 2000,
+    "explanation_examples": 64,
+    "counterfactual_steps": 250,
+    "counterfactual_learning_rate": 0.02
+  }
+}

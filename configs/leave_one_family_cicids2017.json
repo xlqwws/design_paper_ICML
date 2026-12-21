@@ -1,0 +1,52 @@
+{
+  "experiment_name": "lofo_cicids2017",
+  "output_dir": "runs/lofo_cicids2017",
+  "data": {
+    "datasets": [
+      {
+        "name": "CICIDS2017",
+        "path": "D:\\dataset\\CICIDS2017_improved",
+        "max_rows_per_family": 20000,
+        "include_files": [
+          "monday.csv",
+          "tuesday.csv",
+          "wednesday.csv",
+          "thursday.csv",
+          "friday.csv"
+        ]
+      }
+    ],
+    "protocol": "leave_one_family_out",
+    "holdout_family": null,
+    "window_size": 8,
+    "window_stride": 4,
+    "train_fraction": 0.6,
+    "calibration_fraction": 0.2,
+    "seed": 11
+  },
+  "model": {
+    "hidden_dim": 96,
+    "latent_dim": 24,
+    "prior_components": 4,
+    "dropout": 0.1,
+    "beta_kl": 0.01,
+    "consistency_weight": 0.1,
+    "domain_weight": 0.0,
+    "smoothness_weight": 0.02,
+    "ranking_weight": 0.25
+  },
+  "train": {
+    "epochs": 50,
+    "batch_size": 256,
+    "learning_rate": 0.0003,
+    "patience": 8,
+    "seed": 11
+  },
+  "evaluation": {
+    "alpha": 0.01,
+    "bootstrap_repeats": 1000,
+    "explanation_examples": 32,
+    "counterfactual_steps": 200,
+    "counterfactual_learning_rate": 0.03
+  }
+}

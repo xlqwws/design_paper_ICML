@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "alpha": 0.01,
+  "conservative_alpha": 0.005,
+  "bin_seconds": 10,
+  "window": 8,
+  "train_dates": [
+    "14-02-2018"
+  ],
+  "source_validation_date": "15-02-2018",
+  "source_reference_date": "15-02-2018",
+  "hoic_day": "21-02-2018",
+  "late_days": [
+    "22-02-2018",
+    "23-02-2018",
+    "28-02-2018",
+    "01-03-2018",
+    "02-03-2018"
+  ],
+  "external_day": "2010-06-14",
+  "external_support_hours": [
+    0,
+    2
+  ],
+  "external_calibration_hours": [
+    2,
+    4
+  ],
+  "external_test_hours": [
+    4,
+    24
+  ],
+  "horizons": [
+    1,
+    3,
+    8
+  ],
+  "features": [
+    "flows",
+    "packets",
+    "bytes",
+    "one_way_fraction",
+    "median_duration",
+    "duration_iqr"
+  ],
+  "width": 40,
+  "latent": 10,
+  "epochs": 24,
+  "batch": 128,
+  "primary_score": "mean of upper-tail sustained activity and two-sided endpoint predictive loss, ranks fit using earlier benign support only",
+  "primary_policy": "fixed conservative alpha=.005, strict rank comparison and positive infinity below finite resolution",
+  "gates": {
+    "empirical_far_max": 0.01,
+    "hoic_min_flow_recall": 0.2,
+    "external_min_positive_bins": 50,
+    "external_gain_vs_same_policy_rate": 0.05
+  },
+  "folded_clock": "2018 retains relative bin counts at observed 12-hour time; primary 2018 assessment is held-date diagnostic and is not evidence of wall-clock order",
+  "proof": "Selection unit is an active 10-second interval. A distinct secondary report counts every completed flow in each interval. Operating threshold is fit on clean uniform intervals before the evaluation period."
+}
